@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this standard, please cite it as below."
+type: dataset
+title: "Agent Access Standard"
+abstract: "A standard for giving AI agents their own identity, with a crosswalk to public frameworks."
+authors:
+  - family-names: Davis
+    given-names: Jerome
+    affiliation: Second Order Strategy
+version: 2.0.1
+date-released: 2026-11-29
+license: CC-BY-4.0
+url: "https://secondorderstrategy.com/thinking/agent-access-standard-v2"
