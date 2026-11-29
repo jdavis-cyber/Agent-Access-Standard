@@ -1,6 +1,6 @@
 # Agent Access Standard
 
-AI agents often act under the login of the person running them, so no one can tell what the agent did from what the person did. I wrote the Agent Access Standard to fix that: it gives every AI agent its own identity, so each action traces to the agent, the person it acted for, and the grant that allowed it. It's for security leads, AI governance leads and system owners, including teams as small as two people, who want a record that lets them say yes to agents with confidence. This repository holds version 2.0 as plain Markdown, plus the Excel register that goes with it.
+AI agents often act under the login of the person running them, so no one can tell what the agent did from what the person did. I wrote the Agent Access Standard to fix that: it gives every AI agent its own identity, so each action traces to the agent, the person it acted for, and the grant that allowed it. It's for security leads, AI governance leads and system owners, including teams as small as two people, who want a record that lets them say yes to agents with confidence. This repository holds version 2.0.1 as plain Markdown, plus the Excel register that goes with it.
 
 You can also read it on the web at [secondorderstrategy.com](https://secondorderstrategy.com/thinking/agent-access-standard-v2).
 
@@ -50,7 +50,7 @@ Each requirement is met at its own level, and levels stack.
 
 ## How to cite it
 
-Jerome Davis, Second Order Strategy. *Agent Access Standard*, version 2.0, 2026-11-28. https://secondorderstrategy.com/thinking/agent-access-standard-v2
+Jerome Davis, Second Order Strategy. *Agent Access Standard*, version 2.0.1, 2026-11-29. https://secondorderstrategy.com/thinking/agent-access-standard-v2
 
 GitHub reads [CITATION.cff](CITATION.cff) and shows a "Cite this repository" button.
 

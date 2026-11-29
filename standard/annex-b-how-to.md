@@ -129,7 +129,7 @@ Uses the Level 1 shared build (the register).
 
    **Check:** every agent in the register (Requirement 2) has at least one row, or a note saying it uses no keys.
 
-2. **Make a vault folder for each agent.** In your password manager or secrets vault, create one folder per agent, named for the agent. Limit access to the agent's owner and its named backup (Requirement 2). **Check:** open the folder's sharing settings; only the owner, the backup and, where the agent reads the vault at run time, the agent's own vault identity are listed.
+2. **Make a vault folder for each agent.** In your password manager or secrets vault, create one folder per agent, named for the agent. Limit access to the agent's owner and its named backup (Requirement 2). **Check:** open the folder's sharing settings; only the owner, the backup and, where the platform pulls keys from the vault at run time, the agent's own vault identity are listed.
 3. **Issue a new key per system, just for that agent.** In each system the agent uses, create a new key or service account named for the agent and, where the system allows, its grant ID (for example, agent-billing-bot-G12).
 
    Issue each key only for approved grant rows (Requirement 3): one key per agent per system, covering that agent's rows for that system. Give it the narrowest scope the system offers and an expiry date if the system supports one.
@@ -138,7 +138,7 @@ Uses the Level 1 shared build (the register).
 
    **Check:** the system's key list shows a key named for the agent, with its scope, and its expiry where the system supports one.
 
-4. **Give the key to the tool, not the prompt.** Put the key in the agent platform's credential field, or point the agent at the vault entry so the agent reads it at run time.
+4. **Give the key to the tool, not the prompt.** Put the key in the agent platform's credential field, or have the platform's credential integration pull it from the vault at run time, so the key never appears in what the model reads.
 
    An agent with a command line on a developer's machine can print anything its tools read. Give it a sign-in it can't print, such as the code host's app sign-in or a credential helper, or put it behind the gateway (Level 2).
 

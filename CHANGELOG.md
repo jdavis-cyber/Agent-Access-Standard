@@ -2,7 +2,8 @@
 
 ## 2.0.1 (2026-11-29)
 
-- **Register duration check fixed.** The Grant Record flag measured a grant from its start date. It now measures from the approval date, as Requirement 5 and Annex B say, so a grant that starts after approval can no longer run past P1 and still show OK. The standard's text is unchanged.
+- **Register duration check fixed.** The Grant Record flag measured a grant from its start date. It now measures from the approval date, as Requirement 5 and Annex B say, so a grant that starts after approval can no longer run past P1 and still show OK. The standard's text doesn't change for this fix.
+- **Vault keys stay out of the model.** Annex B, Requirement 1, Level 1, step 4 told you to point the agent at its vault entry so it reads the key at run time, which puts the key in what the model reads. The platform's credential integration now pulls the key from the vault instead, so the key never appears in what the model reads. Step 2's check and the matching Annex C line now name the platform, not the agent, as the reader of the vault.
 
 ## 2.0 (2026-11-28)
 

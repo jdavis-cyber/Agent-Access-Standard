@@ -7,7 +7,7 @@ authors:
   - family-names: Davis
     given-names: Jerome
     affiliation: Second Order Strategy
-version: 2.0.0
-date-released: 2026-11-28
+version: 2.0.1
+date-released: 2026-11-29
 license: CC-BY-4.0
 url: "https://secondorderstrategy.com/thinking/agent-access-standard-v2"

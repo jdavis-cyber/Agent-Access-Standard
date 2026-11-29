@@ -41,7 +41,7 @@ Answer yes only when you can show the Check passing today. A requirement is at a
 
 - Uses the Level 1 shared build (the register): done. **Yes / No**
 - Step 1, find every key the agents use today: Every agent in the register (Requirement 2) has at least one row, or a note saying it uses no keys. **Yes / No**
-- Step 2, make a vault folder for each agent: Open the folder's sharing settings; only the owner, the backup and, where the agent reads the vault at run time, the agent's own vault identity are listed. **Yes / No**
+- Step 2, make a vault folder for each agent: Open the folder's sharing settings; only the owner, the backup and, where the platform pulls keys from the vault at run time, the agent's own vault identity are listed. **Yes / No**
 - Step 3, issue a new key per system, just for that agent: The system's key list shows a key named for the agent, with its scope, and its expiry where the system supports one. **Yes / No**
 - Step 4, give the key to the tool, not the prompt: Search the agent's prompt, instructions, configuration and repository for the key's first characters; nothing is found. **Yes / No**
 - Step 5, revoke the old keys: Each old key shows revoked or deleted in its system; the agent still works on its new key. **Yes / No**
