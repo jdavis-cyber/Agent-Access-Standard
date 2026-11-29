@@ -187,10 +187,10 @@ Answer yes only when you can show the Check passing today. A requirement is at a
 - Uses the Level 1 shared build (the grant record and monthly check): done. **Yes / No**
 - Step 1, set your maximum: The maximum is written down. **Yes / No**
 - Step 2, put an end date on every row: No row has a blank end date or one past its limit. **Yes / No**
-- Step 3, make keys expire with the grant: A sampled key's expiry matches its row, or the row notes that the system can't set one. **Yes / No**
+- Step 3, make keys expire with the grant: A sampled key's expiry matches the latest end date of its rows, or its rows note that the system can't set one. **Yes / No**
 - Step 4, look ahead at the monthly check: The monthly reminder asks owners to look at end dates. **Yes / No**
 - Step 5, renew as a new grant: Every renewed row names its previous grant ID and has its own approval. **Yes / No**
-- Step 6, remove access on the end date: Pick a row that ended last month, or end a test row now; its key no longer works. **Yes / No**
+- Step 6, remove access on the end date: Pick a row that ended last month, or end a test row now; its access no longer works, and the key's other rows still do. **Yes / No**
 - Done when: every row has an end date within the maximum, every renewal is approved like a new grant, and access stops on the end date. **Yes / No**
 
 ### Level 2. The system ends grants on its own

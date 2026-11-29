@@ -675,17 +675,17 @@ Uses the Level 1 shared build (the grant record and monthly check).
 
 1. **Set your maximum.** Pick the longest any grant can run: 90 days by default, or an organization-defined value (P1). Write it at the top of the grant record with the date you set it. **Check:** the maximum is written down.
 2. **Put an end date on every row.** It falls no later than the approval date plus the maximum. A row with a blank end date is not a valid grant. **Check:** no row has a blank end date or one past its limit.
-3. **Make keys expire with the grant.** Where a system lets you set an expiry on a key or connection, set it to the row's end date. **Check:** a sampled key's expiry matches its row, or the row notes that the system can't set one.
+3. **Make keys expire with the grant.** Where a system lets you set an expiry on a key or connection, set it to the latest end date among the rows that key covers. **Check:** a sampled key's expiry matches the latest end date of its rows, or its rows note that the system can't set one.
 4. **Look ahead at the monthly check.** At the shared build's monthly check, each agent owner lists their rows ending in the next 30 days and decides which to renew. **Check:** the monthly reminder asks owners to look at end dates.
 5. **Renew as a new grant.** A renewal is a new row with a new grant ID that names the grant it replaces. The system owner approves it before the old row ends.
 
-   Issue a new key with it where the system allows, and revoke the old key when the old row ends.
+   Where the old key covers only that row, issue a new key with the renewal where the system allows, and revoke the old key when the old row ends. Where the key covers other rows too, keep it and move its expiry to the latest end date among its rows.
 
    The agent owner checks the actions again against Requirement 4, and any pre-approvals are accepted again (Requirement 7).
 
    **Check:** every renewed row names its previous grant ID and has its own approval.
 
-6. **Remove access on the end date.** If no renewal is approved by the end date, the agent owner revokes the key or disconnects the agent that day and marks the row ended. **Check:** pick a row that ended last month, or end a test row now; its key no longer works.
+6. **Remove access on the end date.** If no renewal is approved by the end date, the agent owner removes that row's access that day and marks the row ended. Where the key covers only that row, revoke the key or disconnect the agent. Where it covers other rows too, narrow the key's scope or remove the permission that row granted; if the system can't narrow it, issue a new key for the remaining rows and revoke the old one. **Check:** pick a row that ended last month, or end a test row now; its access no longer works, and the key's other rows still do.
 
 **Done when:** every row has an end date within the maximum, every renewal is approved like a new grant, and access stops on the end date.
 
