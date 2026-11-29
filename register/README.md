@@ -1,6 +1,6 @@
-# Agent Access Register v2.0
+# Agent Access Register v2.0.1
 
-`agent-access-register-v2.xlsx` is the Excel companion to the Agent Access Standard v2.0. It is the published file, unchanged (SHA-256 `28d423ee564a1125b7c5c67e077f9a103d2293ba16431e3bef7c9d78ffd674da`).
+`agent-access-register-v2.xlsx` is the Excel companion to the Agent Access Standard v2.0. Version 2.0.1 fixes the grant duration check in the published v2.0 file (SHA-256 `7eadecb196d424f7940ec5e94ded6178d2335955c2d8a69a2e2f22d3b71452a8`).
 
 The workbook records decisions. In its own words: "It records decisions; it does not grant, limit, monitor or revoke access by itself." Your access controls do the enforcing.
 
@@ -72,7 +72,7 @@ One row per grant. A change to scope or end date gets a new Grant ID and a new a
 | Y | Approval / evidence reference | Text |
 | Z | Review flag | Formula |
 
-The flag checks for a missing or duplicate Grant ID, an Agent ID not on the roster, an approver who is the principal or the agent owner, missing approval or grant details, an end date before the start, approval after the start, a grant that is active but expired or active before its start, a grant longer than P1 (or P2 when Urgent? is Yes), and incomplete money or record limits.
+The flag checks for a missing or duplicate Grant ID, an Agent ID not on the roster, an approver who is the principal or the agent owner, missing approval or grant details, an end date before the start, approval after the start, a grant that is active but expired or active before its start, an end date more than P1 days after approval (or P2 when Urgent? is Yes), and incomplete money or record limits.
 
 ## Exceptions
 

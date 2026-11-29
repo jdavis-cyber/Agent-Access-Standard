@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.0.1 (2026-11-29)
+
+- **Register duration check fixed.** The Grant Record flag measured a grant from its start date. It now measures from the approval date, as Requirement 5 and Annex B say, so a grant that starts after approval can no longer run past P1 and still show OK. The standard's text is unchanged.
+
 ## 2.0 (2026-11-28)
 
 - **Identity comes first.** You register every agent with an identity of its own, an owner who answers for it and a backup owner who takes it over when the owner leaves.
