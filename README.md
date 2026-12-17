@@ -1,8 +1,25 @@
 # Agent Access Standard
 
-AI agents often act under the login of the person running them, so no one can tell what the agent did from what the person did. I wrote the Agent Access Standard to fix that: it gives every AI agent its own identity, so each action traces to the agent, the person it acted for, and the grant that allowed it. It's for security leads, AI governance leads and system owners, including teams as small as two people, who want a record that lets them say yes to agents with confidence. This repository holds version 2.0.1 as plain Markdown, plus the Excel register that goes with it.
+**Could your logs tell you it was the agent and not you?**
 
-You can also read it on the web at [secondorderstrategy.com](https://secondorderstrategy.com/thinking/agent-access-standard-v2).
+AI agents often act under the login of the person running them, so the log may not show which of them took an action. I wrote the Agent Access Standard so a team can give each agent its own identity and a named owner, and trace each action to the agent, the person it acted for and the grant that allowed it.
+
+It's for security leads, AI governance leads and system owners, including teams as small as two people.
+
+**[Run the 10-minute self-check](self-check.md)** · **[Copy the register](register/agent-access-register-v2.xlsx)** · **[Read the standard](standard/agent-access-standard-v2.md)** · [Web version](https://secondorderstrategy.com/thinking/agent-access-standard-v2)
+
+## What it changes
+
+Here is the same action logged two ways. The names and IDs are made up.
+
+| | What the log shows |
+|---|---|
+| Agent using Dana's login | `user=dana action=read_report` |
+| Agent with its own identity, at Level 2 | `agent=research-01 principal=dana grant=G-014 action=read_report scopes=reports.read` |
+
+The first entry can't tell you whether Dana or the agent read the report. The second names both and points to grant G-014. In the register, that grant's row shows who approved it, what it allows and the day it ends.
+
+Those five fields come from [Requirement 8](standard/agent-access-standard-v2.md#requirement-8-logs-tell-the-agent-from-the-person). Level 1 works without a gateway. The agent acts under its own identity where the system logs identities. Where it can't, you keep its run log somewhere neither the agent nor its owner can delete it.
 
 ## The ten requirements
 
@@ -47,6 +64,11 @@ Each requirement is met at its own level, and levels stack.
 2. **Copy the register.** Download [the register](register/agent-access-register-v2.xlsx), keep it in your own workspace, and start with one row per agent and one row per grant.
 3. **Make it yours.** Keep the parameter defaults in section 1 or set your own, rename the roles to match your organization, and delete any access pattern you won't allow.
 4. **Build it.** Work from your lowest levels up, using the how-to in Annex B and the checklist in Annex C. Annex D shows where evidence you already keep for other frameworks may carry over.
+
+## What it doesn't do
+
+- The register records decisions. Your access controls do the enforcing.
+- [Annex D](standard/annex-d-crosswalk.md) maps each requirement to public frameworks such as NIST SP 800-53 and ISO/IEC 42001, and rates none of those matches as full. Meeting this standard doesn't make you compliant with any of them.
 
 ## How to cite it
 
